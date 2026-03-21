@@ -1,4 +1,7 @@
 :root {
+  font-family: "Alice", serif;
+  line-height: 150%;
+
   --bg-color: #573824;
   --surface-color: #F0E8C2;
 
@@ -29,4 +32,19 @@ body {
 
 #page img {
   border-radius: 16px;
+}
+
+#page header h1 {
+  color: var(text-color-primary);
+  font-size: 40px;
+  line-height: 140%;
+}
+
+#page section h2 {
+  color: var(--text-color-primary);
+  font-size: 24px;
+}
+
+#page p {
+  color: var(--text-color-secondary);
 }
